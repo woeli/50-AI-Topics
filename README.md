@@ -20,6 +20,7 @@ Notebooks are organised by **AI topic**, making it easy to navigate by area of i
 │   └── Knowledge_Graph.ipynb
 │   └── RAPTOR.ipynb
 │   └── RD_Forget.ipynb
+│   └── Ontology.ipynb
 ├── architecture/        ← Architecture & Internal Working Logics of LLMs
 │   └── models/
 │          └── BART.ipynb
