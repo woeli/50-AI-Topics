@@ -37,6 +37,7 @@ Notebooks are organised by **AI topic**, making it easy to navigate by area of i
 │   └── Belief_State_Engine.ipynb
 │   └── LoT.ipynb
 │   └── TFM.ipynb
+│   └── Speech_to_Speech.ipynb
 ├── agentic/        ← Agentic System
 │   └── dynamic_vertical_agent_creation.ipynb
 │   └── Deep_Search.ipynb
